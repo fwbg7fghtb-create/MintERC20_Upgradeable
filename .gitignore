@@ -1,0 +1,15 @@
+# 依赖包
+node_modules/
+# 编译产物
+artifacts/
+cache/
+# 测试覆盖率报告
+coverage/
+coverage.json
+# 环境变量文件
+.env
+# 日志文件
+*.log
+# IDE 配置文件
+.vscode/
+.idea/
